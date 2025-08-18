@@ -4,7 +4,11 @@
 
 ---
 
-### **If you find this project helpful, please star 🌟 the repo!**  
+## 🌟 Overview
+
+## I’ve open-sourced this project because I believe in the power of community and collaboration. Whether you’re a developer wanting to learn more about Trading bot, a trader looking to automate your strategies, or simply curious about crypto trading, I hope this project provides value. By sharing the code, I invite others to build upon it, improve it, and perhaps even create something entirely new.
+
+### **If you find this project helpful, please star 🌟 and watch 👀 the repo!**  
 #### Your feedback and stars motivate further development. Thank you!
 > **Note:** Other folders and features are currently in development and will be deployed ASAP. Stay tuned for updates!
 
@@ -15,8 +19,6 @@
 [![License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 ---
-
-## 🌟 Overview
 
 **Ready to level up your Solana trading?**  
 This repo provides a battle-tested, ultra-fast Solana trading bot you can fully customize for your own strategies.  
@@ -376,7 +378,6 @@ For ultra-fast swap code using off-chain signing and custom sell logic optimizat
 
 ### Contact Information
 - **Telegram**: [@hanshaze007](https://t.me/hanshaze007)
-
 
 ## 📄 License
 

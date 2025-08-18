@@ -1,6 +1,10 @@
 # 🚀 Solana Copy Sniper & MEV Trading Bot (Node.js & Rust) — PumpFun, Bonk, Raydium
 
 > **Ultra-fast, customizable Solana copy trading, sniper, and MEV bot with advanced sell logic for maximum profit.**
+[![GitHub stars](https://img.shields.io/github/stars/hanshaze/solana-sniper-copy-mev-trading-bot?style=social)](https://github.com/hanshaze/solana-sniper-copy-mev-trading-bot)
+[![GitHub forks](https://img.shields.io/github/forks/hanshaze/solana-sniper-copy-mev-trading-bot?style=social)](https://github.com/hanshaze/solana-sniper-copy-mev-trading-bot)
+[![GitHub issues](https://img.shields.io/github/issues/hanshaze/solana-sniper-copy-mev-trading-bot)](https://github.com/hanshaze/solana-sniper-copy-mev-trading-bot/issues)
+[![GitHub license](https://img.shields.io/github/license/hanshaze/solana-sniper-copy-mev-trading-bot)](https://github.com/hanshaze/solana-sniper-copy-mev-trading-bot/blob/main/LICENSE)
 
 ---
 
